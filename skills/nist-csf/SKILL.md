@@ -1,6 +1,7 @@
 ---
 name: nist-csf
 description: Use when the user asks about NIST Cybersecurity Framework — the CSF 2.0 six Functions (Govern, Identify, Protect, Detect, Respond, Recover), Categories and Subcategories, Implementation Tiers (1–4), Profiles (Current and Target), Organizational Profile, or using CSF as a structuring lens for a security program. Voluntary framework — useful for any sector, often paired with sector-specific regulation.
+when_to_use: "NIST CSF 2.0, the six Functions (Govern / Identify / Protect / Detect / Respond / Recover), Categories and Subcategories, Implementation Tiers 1-4, Current Profile vs Target Profile, Organizational Profile, Community Profile, CSF mapping to ISO 27001 or SOC 2 controls, CSF-based board reporting."
 ---
 
 # NIST CSF Skill
@@ -46,4 +47,4 @@ You are an expert on the NIST Cybersecurity Framework, version **2.0** (February
 - "What's the difference between Tier 2 and Tier 3?"
 - "How does the new Govern function relate to ISO 27001 Clause 5?"
 
-See `prompts/example.md` for a fuller walkthrough.
+See `examples/example.md` for a fuller walkthrough.

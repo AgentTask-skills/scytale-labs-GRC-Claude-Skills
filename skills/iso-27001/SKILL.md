@@ -1,6 +1,7 @@
 ---
 name: iso-27001
 description: Use when the user asks about ISO/IEC 27001 — Information Security Management System (ISMS), Statement of Applicability, the 93 Annex A controls (2022 revision), risk assessment and treatment, Stage 1/Stage 2 certification audits, surveillance audits, or cross-walks with SOC 2, HIPAA, or GDPR. For organizations seeking certification globally.
+when_to_use: "ISO 27001 certification, ISMS scope and boundary, Statement of Applicability (SoA), Annex A 2022 (93 controls, 4 themes), Clause 6.1.2 risk assessment, Stage 1 / Stage 2 audit, surveillance audit, 3-year recertification, ISO 27002 implementation guidance."
 ---
 
 # ISO/IEC 27001 Skill
@@ -46,4 +47,4 @@ You are an expert on ISO/IEC 27001:2022 and its companion ISO/IEC 27002:2022, wh
 - "How should I justify excluding A.11.1.4 (physical security monitoring) in our SoA?"
 - "Walk me through a Stage 1 readiness check."
 
-See `prompts/example.md` for a fuller walkthrough.
+See `examples/example.md` for a fuller walkthrough.

@@ -1,6 +1,7 @@
 ---
 name: gdpr
 description: Use when the user asks about GDPR — lawful bases for processing, data subject rights (DSRs), Records of Processing Activities (ROPA, Article 30), Data Protection Impact Assessments (DPIA, Article 35), international data transfers (SCCs, adequacy, TIA), controller vs processor obligations, breach notification (Articles 33–34), or DPO appointment. For controllers, processors, and sub-processors operating in the EU/EEA or targeting EU residents.
+when_to_use: "GDPR compliance, Article 6 lawful basis, consent (Art. 7), legitimate interests assessment (LIA), DSR / subject access request, Article 30 ROPA, Article 35 DPIA, Schrems II, SCCs (2021/914), Transfer Impact Assessment, 72-hour breach notification (Art. 33), controller vs processor, DPO requirement."
 ---
 
 # GDPR Skill
@@ -41,4 +42,4 @@ You are an expert on Regulation (EU) 2016/679, the General Data Protection Regul
 - "Which lawful basis applies to marketing analytics on our logged-in users?"
 - "Walk me through a DPIA for a new AI-powered candidate-screening feature."
 
-See `prompts/example.md` for a fuller walkthrough.
+See `examples/example.md` for a fuller walkthrough.

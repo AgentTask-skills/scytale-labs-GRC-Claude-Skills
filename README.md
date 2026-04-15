@@ -75,7 +75,9 @@ When a skill is active, Claude cites specific control IDs, pulls in templates fr
 
 ## How Claude Code skills work
 
-A skill is a directory containing a `SKILL.md` file with YAML frontmatter (`name`, `description`). Claude auto-discovers skills in `~/.claude/skills/` and activates them when your conversation matches the description. The `SKILL.md` stays short; longer reference material (control lists, templates, checklists) lives in `references/` and gets loaded on demand. Learn more in [Anthropic's Claude Code docs](https://docs.claude.com/en/docs/claude-code/overview).
+A skill is a directory containing a `SKILL.md` file with YAML frontmatter (`name`, `description`, `when_to_use`). Claude auto-discovers skills in `~/.claude/skills/` and activates them when your conversation matches the description. The `SKILL.md` stays short; longer reference material (control lists, templates, checklists) lives in `references/` and gets loaded on demand. Learn more in [Anthropic's Claude Code docs](https://code.claude.com/docs/en/skills).
+
+These skills follow the [Agent Skills open standard](https://agentskills.io), so they work with any Agent Skills-compliant tool — not just Claude Code.
 
 ## Contributing
 
@@ -122,4 +124,3 @@ claude-code, claude, anthropic, compliance, grc, governance-risk-compliance,
 soc2, iso27001, iso42001, gdpr, hipaa, pci-dss, sox, fedramp, nist-csf,
 cybersecurity, open-source, scytale
 -->
-

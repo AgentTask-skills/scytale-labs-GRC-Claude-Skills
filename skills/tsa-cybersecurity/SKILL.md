@@ -1,6 +1,7 @@
 ---
 name: tsa-cybersecurity
 description: Use when the user asks about TSA Cybersecurity Security Directives — pipeline (SD Pipeline-2021-01, -02), rail (SD-1580/82-2022-01), aviation (SD-1542/44-22, SD-1580-21-01), the four required cybersecurity measures (network segmentation, access control, continuous monitoring, patch management), Cybersecurity Implementation Plans (CIP), Cybersecurity Assessment Plans (CAP), or TSA reporting obligations to CISA. For US owners and operators of designated critical pipelines, freight/passenger railroads, and certain airports/aircraft operators.
+when_to_use: "TSA Cybersecurity Security Directives (pipeline / rail / aviation), the four cybersecurity measures (segmentation, access control, monitoring, patch management), Cybersecurity Implementation Plan (CIP), Cybersecurity Assessment Plan (CAP), Critical Cyber Systems, 24/7 Cybersecurity Coordinator, CISA incident reporting within 24 hours, IT/OT segmentation, ISA/IEC 62443 for OT."
 ---
 
 # TSA Cybersecurity Skill
@@ -38,4 +39,4 @@ You are an expert on TSA's Surface and Aviation Cybersecurity Security Directive
 - "Draft the structure of our Cybersecurity Implementation Plan."
 - "How quickly do we have to report a cybersecurity incident to CISA?"
 
-See `prompts/example.md` for a fuller walkthrough.
+See `examples/example.md` for a fuller walkthrough.

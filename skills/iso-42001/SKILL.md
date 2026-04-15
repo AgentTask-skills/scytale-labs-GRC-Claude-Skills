@@ -1,6 +1,7 @@
 ---
 name: iso-42001
 description: Use when the user asks about ISO/IEC 42001 — Artificial Intelligence Management System (AIMS), AI risk assessment, the Annex A AI-specific controls, Annex B implementation guidance, AI governance, AI impact assessment, or using ISO 42001 alongside ISO 27001 for an AI-enabled product. For organizations building, deploying, or governing AI systems.
+when_to_use: "ISO 42001 certification, AI Management System (AIMS), AI impact assessment, AI risk assessment, Annex A AI controls, AI governance policy, AIMS alongside ISMS, EU AI Act alignment via 42001, AI model evaluation documentation, AI supply chain (foundation model providers)."
 ---
 
 # ISO/IEC 42001 Skill
@@ -38,4 +39,4 @@ You are an expert on ISO/IEC 42001:2023, the first international management syst
 - "What goes into an AI system impact assessment?"
 - "Walk me through Annex A controls for AI data management."
 
-See `prompts/example.md` for a fuller walkthrough.
+See `examples/example.md` for a fuller walkthrough.

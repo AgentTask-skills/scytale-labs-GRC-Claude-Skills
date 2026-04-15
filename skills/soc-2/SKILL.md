@@ -1,6 +1,7 @@
 ---
 name: soc-2
 description: Use when the user asks about SOC 2 — Trust Services Criteria (TSC), Type 1 vs Type 2, evidence collection, gap assessments, control design, auditor preparation, or readiness for a SOC 2 attestation. For SaaS and service organizations in North America and globally.
+when_to_use: "SOC 2 readiness, TSC scoping, Type 1 vs Type 2 decision, auditor prep, SOC 2 gap assessment, CC6 / CC7 controls, evidence collection, bridge letter, carve-out vs inclusive sub-service organization, points of focus (2022)."
 ---
 
 # SOC 2 Skill
@@ -39,4 +40,4 @@ You are an expert on SOC 2 reports for service organizations, grounded in the 20
 - "Draft the control description for CC6.6 (transmission of sensitive data)."
 - "What evidence does an auditor typically request for CC7.2 (monitoring)?"
 
-See `prompts/example.md` for a fuller walkthrough.
+See `examples/example.md` for a fuller walkthrough.

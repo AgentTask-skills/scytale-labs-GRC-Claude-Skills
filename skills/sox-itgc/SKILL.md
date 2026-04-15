@@ -1,6 +1,7 @@
 ---
 name: sox-itgc
 description: Use when the user asks about SOX ITGC (Sarbanes-Oxley IT General Controls) — access management, change management, computer operations, system development, control testing, working papers, deficiency remediation, deficiency severity (SD / MW), or moving from point-in-time to continuous ITGC monitoring. For publicly traded companies, pre-IPO companies preparing for SOX, and their internal audit and finance teams.
+when_to_use: "SOX ITGC, Sarbanes-Oxley IT General Controls, four ITGC domains (access / change / operations / development), SOX 404 program, working papers and evidence requests, deficiency classification (deficiency / significant deficiency / material weakness), continuous monitoring vs point-in-time testing, PCAOB AS 2201, COSO 2013, user access reviews, segregation of duties."
 ---
 
 # SOX ITGC Skill
@@ -58,4 +59,4 @@ You are an expert on SOX IT General Controls supporting financial reporting unde
 - "Walk me through testing change management controls for a 6-month Type 2 sample."
 - "How do I classify a missed quarterly access review — significant deficiency or just a deficiency?"
 
-See `prompts/example.md` for a fuller walkthrough.
+See `examples/example.md` for a fuller walkthrough.

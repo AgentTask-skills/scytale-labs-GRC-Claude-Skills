@@ -1,6 +1,7 @@
 ---
 name: hipaa
 description: Use when the user asks about HIPAA — Privacy Rule, Security Rule (administrative, physical, technical safeguards), Breach Notification Rule, Business Associate Agreements (BAAs), the HITECH Act, OCR audits, or determining whether an organisation is a covered entity or business associate. For US healthcare providers, health plans, clearinghouses, and their business associates and subcontractors.
+when_to_use: "HIPAA compliance, Privacy Rule (164.5xx), Security Rule safeguards (administrative, physical, technical — 164.308/310/312), BAA draft and review, Breach Notification Rule and 60-day clock, PHI 18 identifiers, covered entity vs business associate, 164.308(a)(1)(ii)(A) risk analysis, OCR audit prep, HITECH flow-down."
 ---
 
 # HIPAA Skill
@@ -41,4 +42,4 @@ You are an expert on the US Health Insurance Portability and Accountability Act 
 - "Walk me through a Security Rule risk analysis for a telehealth app."
 - "Are we a covered entity or a business associate?"
 
-See `prompts/example.md` for a fuller walkthrough.
+See `examples/example.md` for a fuller walkthrough.

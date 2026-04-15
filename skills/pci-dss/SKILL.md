@@ -1,6 +1,7 @@
 ---
 name: pci-dss
 description: Use when the user asks about PCI DSS — the v4.0 (or v4.0.1) twelve requirements, scoping the cardholder data environment (CDE), Self-Assessment Questionnaires (SAQs), Reports on Compliance (ROCs), tokenization, segmentation, merchant levels, or PCI's customized vs defined approach to validation. For merchants, service providers, and their assessors.
+when_to_use: "PCI DSS v4.0.1, twelve requirements, SAQ selection (A / A-EP / D / B-IP / C-VT / P2PE), cardholder data environment (CDE) scoping, segmentation testing, tokenization, MFA into the CDE (Req 8.4), e-skimming detection (Req 11.6.1), Customized Approach + Targeted Risk Analysis, merchant level 1-4, ASV scans."
 ---
 
 # PCI DSS Skill
@@ -47,4 +48,4 @@ You are an expert on the Payment Card Industry Data Security Standard, current w
 - "What does Req 11.4.4 require for our network IDS?"
 - "Walk me through the Customized Approach for Req 8.3.6 password complexity."
 
-See `prompts/example.md` for a fuller walkthrough.
+See `examples/example.md` for a fuller walkthrough.

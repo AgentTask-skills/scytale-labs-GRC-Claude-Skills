@@ -1,6 +1,7 @@
 ---
 name: fedramp
 description: Use when the user asks about FedRAMP — the US government cloud authorization program, impact levels (Low/Moderate/High/LI-SaaS), NIST SP 800-53 control baselines, the System Security Plan (SSP), 3PAO assessment, JAB vs Agency authorization paths, the FedRAMP Marketplace, the ATO (Authority to Operate), or continuous monitoring obligations. For cloud service providers selling to US federal agencies.
+when_to_use: "FedRAMP authorization, impact level (Low / LI-SaaS / Moderate / High) selection, FIPS 199 categorization, JAB P-ATO vs Agency ATO, System Security Plan (SSP), Customer Responsibility Matrix (CRM), 3PAO Readiness Assessment, Continuous Monitoring (ConMon), POAM, NIST SP 800-53 Rev. 5 baseline, FIPS 140 validated crypto, OSCAL."
 ---
 
 # FedRAMP Skill
@@ -51,4 +52,4 @@ End-to-end timelines are typically 12–24 months. Plan accordingly.
 - "Walk me through the SSP outline for a Moderate baseline."
 - "What does our continuous monitoring program need to look like?"
 
-See `prompts/example.md` for a fuller walkthrough.
+See `examples/example.md` for a fuller walkthrough.
