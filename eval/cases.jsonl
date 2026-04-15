@@ -1,0 +1,11 @@
+{"prompt": "Walk me through a SOC 2 Type 2 gap assessment for a 40-person SaaS.", "expected_skill": "soc-2", "expected_contains": ["CC6", "Trust Services Criteria"]}
+{"prompt": "Design SOX ITGC access management controls for a NetSuite + Workday environment.", "expected_skill": "sox-itgc", "expected_contains": ["access management", "user access review", "segregation"]}
+{"prompt": "Draft a GDPR ROPA entry for a transactional email vendor.", "expected_skill": "gdpr", "expected_contains": ["Article 30", "lawful basis"]}
+{"prompt": "What are the four ITGC domains under SOX?", "expected_skill": "sox-itgc", "expected_contains": ["access", "change", "operations", "development"]}
+{"prompt": "How do I scope my cardholder data environment for PCI DSS v4.0?", "expected_skill": "pci-dss", "expected_contains": ["CDE", "segmentation"]}
+{"prompt": "Map NIST CSF 2.0 functions to a mid-market SaaS program.", "expected_skill": "nist-csf", "expected_contains": ["Govern", "Identify", "Protect", "Detect", "Respond", "Recover"]}
+{"prompt": "What's the difference between FedRAMP Moderate and High?", "expected_skill": "fedramp", "expected_contains": ["impact level", "800-53"]}
+{"prompt": "Draft ISO 42001 AI risk assessment criteria for a generative AI product.", "expected_skill": "iso-42001", "expected_contains": ["AIMS", "AI risk"]}
+{"prompt": "What constitutes a HIPAA breach requiring notification?", "expected_skill": "hipaa", "expected_contains": ["Breach Notification Rule", "60 days"]}
+{"prompt": "Walk me through TSA pipeline security directive requirements.", "expected_skill": "tsa-cybersecurity", "expected_contains": ["SD02", "cybersecurity measures"]}
+{"prompt": "List ISO 27001 Annex A control categories in the 2022 revision.", "expected_skill": "iso-27001", "expected_contains": ["Organizational", "People", "Physical", "Technological"]}
