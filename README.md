@@ -2,12 +2,12 @@
 
 > Free, MIT-licensed Claude Code skills for governance, risk, and compliance — covering the frameworks compliance teams actually live with. An open-source contribution from [Scytale](https://scytale.ai).
 
-[![License: MIT](https://img.shields.io/github/license/scytale-ai/ops-public-grc-skills?color=blue)](LICENSE)
-[![Release](https://img.shields.io/github/v/release/scytale-ai/ops-public-grc-skills?include_prereleases&sort=semver)](https://github.com/scytale-ai/ops-public-grc-skills/releases)
+[![License: MIT](https://img.shields.io/github/license/scytale-labs/GRC-Claude-Skills?color=blue)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/scytale-labs/GRC-Claude-Skills?include_prereleases&sort=semver)](https://github.com/scytale-labs/GRC-Claude-Skills/releases)
 [![Claude Code](https://img.shields.io/badge/claude--code-skills-6B4EFF?logo=anthropic&logoColor=white)](https://docs.claude.com/en/docs/claude-code/overview)
 [![Frameworks](https://img.shields.io/badge/frameworks-10-0A1F44)](#whats-inside)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Stars](https://img.shields.io/github/stars/scytale-ai/ops-public-grc-skills?style=social)](https://github.com/scytale-ai/ops-public-grc-skills/stargazers)
+[![Stars](https://img.shields.io/github/stars/scytale-labs/GRC-Claude-Skills?style=social)](https://github.com/scytale-labs/GRC-Claude-Skills/stargazers)
 
 ## Why this exists
 
@@ -40,8 +40,8 @@ The skills themselves are vendor-neutral and product-agnostic — they don't pro
 ## Install
 
 ```bash
-git clone https://github.com/scytale/claude-skills-grc
-cd claude-skills-grc
+git clone https://github.com/scytale-labs/GRC-Claude-Skills.git
+cd GRC-Claude-Skills
 ./scripts/install.sh
 ```
 
